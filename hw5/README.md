@@ -1,6 +1,6 @@
 # Домашнее задание 5
 
-Чепеньков Артём Игоревич
+Чепеньков Артём Игоревич, 23213
 
 - **Предсказатели:** ESMFold v1 и OpenFold (веса OpenFold, monomer).
 - **Веб-выравнивание:** jFATCAT-rigid, [RCSB PDB](https://www.rcsb.org/alignment).
