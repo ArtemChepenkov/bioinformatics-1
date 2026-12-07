@@ -1,0 +1,18 @@
+{
+  "sequence": "MPGWFKKAWYGLASLLSFSSFILIIVALVVPHWLSGKILCQTGVDLVNATDRELVKFIGDIYYGLFRGCKVRQCGLGGRQSQFTIFPHLVKELNAGLHVM",
+  "length": 100,
+  "sequence_sha256": "7fc94b6a599c1f91d68030622787200ee8bc0e8fbf6261659a070ca028d29d74",
+  "predictors": [
+    "ESMFold",
+    "OpenFold"
+  ],
+  "alignment_method": "jFATCAT-rigid",
+  "alignment_url": "https://www.rcsb.org/alignment",
+  "assembly": 1,
+  "chain": "A",
+  "openfold_settings": {
+    "weight_set": "OpenFold",
+    "model_mode": "monomer",
+    "relax_prediction": true
+  }
+}

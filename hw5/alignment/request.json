@@ -1,0 +1,37 @@
+{
+  "query": {
+    "options": {
+      "return_sequence_data": false
+    },
+    "context": {
+      "mode": "pairwise",
+      "method": {
+        "name": "fatcat-rigid",
+        "parameters": {
+          "rmsd_cutoff": 3,
+          "afp_dist_cutoff": 1600,
+          "fragment_length": 8
+        }
+      },
+      "structures": [
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/47c9cf4e-9830-45da-81f2-8a3574de1e61/ESMFold.bcif",
+          "format": "mmcif",
+          "name": "ESMFold.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        },
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/68c4ab1a-70e5-4447-9f0b-f9bca76ba62f/OpenFold.bcif",
+          "format": "mmcif",
+          "name": "OpenFold.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        }
+      ]
+    }
+  },
+  "files": []
+}
